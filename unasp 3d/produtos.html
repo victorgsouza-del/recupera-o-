@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | UNASP 3D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="produto.js">
+</head>
+<body>
+    <header>
+        <h1>UNASP 3D</h1>
+        <p>Catálogo Interativo de Produtos</p>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="aprender.html">Aprender</a></li>
+            <li><a href="produtos.html">Catálogo</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Explorar Produtos</h2>
+        <p style="margin-bottom: 15px;" id="contadorResultados"></p>
+        
+        <section class="filtros">
+            <input type="text" id="inputBusca" placeholder="Buscar por nome do produto...">
+            <select id="selectCategoria">
+                <option value="Todas">Todas as Categorias</option>
+                <option value="Decoração">Decoração</option>
+                <option value="Educação">Educação</option>
+                <option value="Organização">Organização</option>
+                <option value="Acessórios">Acessórios</option>
+                <option value="Protótipos">Protótipos</option>
+            </select>
+        </section>
+
+        <div id="gradeProdutos" class="grade"></div>
+        <p id="mensagemErro" style="display: none; color: red; font-weight: bold; margin-top: 20px;">Nenhum produto encontrado para essa busca.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UNASP 3D - Projeto Educativo.</p>
+    </footer>
+
+    <script src="produtos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
